@@ -21,7 +21,7 @@
                 "open_issues": 72,
                 "owner": "py-why",
                 "repo": "causal-learn",
-                "stars": 1726,
+                "stars": 1727,
                 "topics": [
                   "causal",
                   "causal-discovery",
@@ -58,7 +58,7 @@
                 "open_issues": 25,
                 "owner": "huawei-noah",
                 "repo": "trustworthyAI",
-                "stars": 1154,
+                "stars": 1153,
                 "topics": [
                   "causal-discovery",
                   "causal-inference",
@@ -127,7 +127,7 @@
                 "open_issues": 190,
                 "owner": "py-why",
                 "repo": "dowhy",
-                "stars": 8417,
+                "stars": 8420,
                 "topics": [
                   "bayesian-networks",
                   "causal-inference",
@@ -184,11 +184,11 @@
                 "id": 195914972,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T18:19:29Z",
-                "open_issues": 13,
+                "last_commit": "2026-11-29T00:25:59Z",
+                "open_issues": 20,
                 "owner": "uber",
                 "repo": "causalml",
-                "stars": 6051,
+                "stars": 6053,
                 "topics": [
                   "causal-inference",
                   "incubation",
@@ -291,7 +291,7 @@
                 "open_issues": 26,
                 "owner": "DoubleML",
                 "repo": "doubleml-for-py",
-                "stars": 805,
+                "stars": 806,
                 "topics": [
                   "causal-inference",
                   "data-science",
@@ -317,8 +317,8 @@
                 "id": 539537904,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T21:40:23Z",
-                "open_issues": 190,
+                "last_commit": "2026-11-28T23:28:50Z",
+                "open_issues": 188,
                 "owner": "pymc-labs",
                 "repo": "CausalPy",
                 "stars": 1218,
@@ -343,11 +343,11 @@
                 "id": 1026640764,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-28T17:48:53Z",
+                "last_commit": "2026-11-29T18:06:45Z",
                 "open_issues": 1,
                 "owner": "brycewang-stanford",
                 "repo": "StatsPAI",
-                "stars": 388,
+                "stars": 389,
                 "topics": [
                   "agent-native",
                   "ai-agents",
@@ -392,8 +392,8 @@
                 "id": 234086215,
                 "language": "Python",
                 "license": "GPL-2.0",
-                "last_commit": "2026-11-07T08:50:49Z",
-                "open_issues": 29,
+                "last_commit": "2026-11-29T10:39:09Z",
+                "open_issues": 30,
                 "owner": "felixleopoldo",
                 "repo": "benchpress",
                 "stars": 86,
@@ -428,7 +428,7 @@
                 "open_issues": 72,
                 "owner": "py-why",
                 "repo": "causal-learn",
-                "stars": 1726,
+                "stars": 1727,
                 "topics": [
                   "causal",
                   "causal-discovery",
@@ -588,10 +588,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-21T06:11:04Z",
-                "open_issues": 689,
+                "open_issues": 691,
                 "owner": "pgmpy",
                 "repo": "pgmpy",
-                "stars": 3392,
+                "stars": 3393,
                 "topics": [
                   "bayesian-networks",
                   "causal-discovery",
@@ -628,7 +628,7 @@
                 "open_issues": 20,
                 "owner": "jakobrunge",
                 "repo": "tigramite",
-                "stars": 1743,
+                "stars": 1745,
                 "topics": []
               },
               "first_seen": "2026-10-28T21:17:59.926Z"
@@ -765,7 +765,7 @@
                 "id": 1420741072,
                 "language": "Python",
                 "license": null,
-                "last_commit": "2026-11-20T11:04:41Z",
+                "last_commit": "2026-11-29T13:24:56Z",
                 "open_issues": 0,
                 "owner": "kazuyamagiwa",
                 "repo": "causal-automata",
@@ -1053,11 +1053,11 @@
                         "id": 65554548,
                         "language": "C++",
                         "license": "GPL-3.0",
-                        "last_commit": "2026-04-30T18:40:09Z",
+                        "last_commit": "2026-11-29T06:27:10Z",
                         "open_issues": 69,
                         "owner": "grf-labs",
                         "repo": "grf",
-                        "stars": 1122,
+                        "stars": 1123,
                         "topics": [
                           "causal-forest",
                           "causal-inference",
@@ -1081,11 +1081,11 @@
                         "id": 65554548,
                         "language": "C++",
                         "license": "GPL-3.0",
-                        "last_commit": "2026-04-30T18:40:09Z",
+                        "last_commit": "2026-11-29T06:27:10Z",
                         "open_issues": 69,
                         "owner": "grf-labs",
                         "repo": "grf",
-                        "stars": 1122,
+                        "stars": 1123,
                         "topics": [
                           "causal-forest",
                           "causal-inference",
@@ -1916,7 +1916,7 @@
                 "open_issues": 12,
                 "owner": "p-lambda",
                 "repo": "wilds",
-                "stars": 604,
+                "stars": 605,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:40:46.224Z"
@@ -2542,7 +2542,7 @@
                 "open_issues": 360,
                 "owner": "google-deepmind",
                 "repo": "deepmind-research",
-                "stars": 15313,
+                "stars": 15317,
                 "topics": []
               },
               "first_seen": "2026-10-28T21:17:59.926Z"
@@ -3061,7 +3061,7 @@
                 "open_issues": 20,
                 "owner": "jakobrunge",
                 "repo": "tigramite",
-                "stars": 1743,
+                "stars": 1745,
                 "topics": []
               },
               "first_seen": "2026-10-28T21:17:59.926Z"
@@ -3076,7 +3076,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T22:35:54.574Z",
+    "last_updated": "2026-11-29T22:52:05.852Z",
     "original_repository_info": {
       "archived": false,
       "description": "An index of algorithms for learning causality with data",
