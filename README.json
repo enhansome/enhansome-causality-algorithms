@@ -18,10 +18,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-27T10:05:56Z",
-                "open_issues": 72,
+                "open_issues": 73,
                 "owner": "py-why",
                 "repo": "causal-learn",
-                "stars": 1728,
+                "stars": 1731,
                 "topics": [
                   "causal",
                   "causal-discovery",
@@ -58,7 +58,7 @@
                 "open_issues": 25,
                 "owner": "huawei-noah",
                 "repo": "trustworthyAI",
-                "stars": 1153,
+                "stars": 1154,
                 "topics": [
                   "causal-discovery",
                   "causal-inference",
@@ -124,10 +124,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-17T08:56:14Z",
-                "open_issues": 190,
+                "open_issues": 189,
                 "owner": "py-why",
                 "repo": "dowhy",
-                "stars": 8422,
+                "stars": 8427,
                 "topics": [
                   "bayesian-networks",
                   "causal-inference",
@@ -157,10 +157,10 @@
                 "language": "Jupyter Notebook",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-23T19:09:05Z",
-                "open_issues": 429,
+                "open_issues": 431,
                 "owner": "py-why",
                 "repo": "EconML",
-                "stars": 4865,
+                "stars": 4867,
                 "topics": [
                   "causal-inference",
                   "causality",
@@ -184,11 +184,11 @@
                 "id": 195914972,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-29T00:25:59Z",
-                "open_issues": 24,
+                "last_commit": "2026-12-01T16:48:10Z",
+                "open_issues": 23,
                 "owner": "uber",
                 "repo": "causalml",
-                "stars": 6053,
+                "stars": 6056,
                 "topics": [
                   "causal-inference",
                   "incubation",
@@ -257,7 +257,7 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2023-10-21T16:05:46Z",
-                "open_issues": 41,
+                "open_issues": 40,
                 "owner": "maks-sh",
                 "repo": "scikit-uplift",
                 "stars": 821,
@@ -287,11 +287,11 @@
                 "id": 294121258,
                 "language": "Python",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-30T16:22:50Z",
-                "open_issues": 22,
+                "last_commit": "2026-12-01T08:24:48Z",
+                "open_issues": 27,
                 "owner": "DoubleML",
                 "repo": "doubleml-for-py",
-                "stars": 806,
+                "stars": 807,
                 "topics": [
                   "causal-inference",
                   "data-science",
@@ -321,7 +321,7 @@
                 "open_issues": 218,
                 "owner": "pymc-labs",
                 "repo": "CausalPy",
-                "stars": 1218,
+                "stars": 1219,
                 "topics": [
                   "causal-inference",
                   "pymc",
@@ -343,17 +343,16 @@
                 "id": 1026640764,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-30T06:44:04Z",
+                "last_commit": "2026-12-02T09:20:03Z",
                 "open_issues": 0,
                 "owner": "brycewang-stanford",
                 "repo": "StatsPAI",
-                "stars": 391,
+                "stars": 394,
                 "topics": [
                   "agent-native",
                   "ai-agents",
                   "causal-discovery",
                   "causal-inference",
-                  "data-science",
                   "difference-in-differences",
                   "double-machine-learning",
                   "econometrics",
@@ -367,6 +366,7 @@
                   "rstats",
                   "stata",
                   "statistics",
+                  "statspai",
                   "synthetic-control",
                   "treatment-effects"
                 ]
@@ -396,7 +396,7 @@
                 "open_issues": 30,
                 "owner": "felixleopoldo",
                 "repo": "benchpress",
-                "stars": 86,
+                "stars": 87,
                 "topics": [
                   "bayesian-networks",
                   "benchmarking",
@@ -425,10 +425,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-27T10:05:56Z",
-                "open_issues": 72,
+                "open_issues": 73,
                 "owner": "py-why",
                 "repo": "causal-learn",
-                "stars": 1728,
+                "stars": 1731,
                 "topics": [
                   "causal",
                   "causal-discovery",
@@ -461,11 +461,11 @@
                 "id": 45061433,
                 "language": "Java",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-30T05:19:13Z",
+                "last_commit": "2026-12-02T07:52:57Z",
                 "open_issues": 1,
                 "owner": "cmu-phil",
                 "repo": "tetrad",
-                "stars": 449,
+                "stars": 451,
                 "topics": []
               },
               "first_seen": "2026-10-28T21:17:59.926Z"
@@ -540,7 +540,7 @@
                 "open_issues": 34,
                 "owner": "mckinsey",
                 "repo": "causalnex",
-                "stars": 2491,
+                "stars": 2492,
                 "topics": [
                   "bayesian-inference",
                   "bayesian-networks",
@@ -588,10 +588,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-21T06:11:04Z",
-                "open_issues": 693,
+                "open_issues": 696,
                 "owner": "pgmpy",
                 "repo": "pgmpy",
-                "stars": 3394,
+                "stars": 3395,
                 "topics": [
                   "bayesian-networks",
                   "causal-discovery",
@@ -625,10 +625,10 @@
                 "language": "Jupyter Notebook",
                 "license": "GPL-3.0",
                 "last_commit": "2026-01-14T22:41:36Z",
-                "open_issues": 20,
+                "open_issues": 21,
                 "owner": "jakobrunge",
                 "repo": "tigramite",
-                "stars": 1746,
+                "stars": 1751,
                 "topics": []
               },
               "first_seen": "2026-10-28T21:17:59.926Z"
@@ -676,7 +676,7 @@
                 "open_issues": 96,
                 "owner": "microsoft",
                 "repo": "causica",
-                "stars": 537,
+                "stars": 538,
                 "topics": []
               },
               "first_seen": "2026-10-28T21:17:59.926Z"
@@ -697,7 +697,7 @@
                 "open_issues": 31,
                 "owner": "cdt15",
                 "repo": "lingam",
-                "stars": 513,
+                "stars": 514,
                 "topics": [
                   "causal-discovery",
                   "causal-inference",
@@ -1530,7 +1530,7 @@
                     "open_issues": 6,
                     "owner": "bcallaway11",
                     "repo": "did",
-                    "stars": 428,
+                    "stars": 429,
                     "topics": []
                   },
                   "first_seen": "2026-10-28T21:17:59.926Z"
@@ -1551,7 +1551,7 @@
                     "open_issues": 1,
                     "owner": "rdpackages",
                     "repo": "rdrobust",
-                    "stars": 99,
+                    "stars": 100,
                     "topics": [
                       "causal-inference",
                       "program-evaluation",
@@ -1647,7 +1647,7 @@
                     "open_issues": 60,
                     "owner": "synth-inference",
                     "repo": "synthdid",
-                    "stars": 317,
+                    "stars": 318,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:40:46.224Z"
@@ -1895,7 +1895,7 @@
                 "open_issues": 7,
                 "owner": "facebookresearch",
                 "repo": "DomainBed",
-                "stars": 1630,
+                "stars": 1632,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:40:46.224Z"
@@ -1916,7 +1916,7 @@
                 "open_issues": 12,
                 "owner": "p-lambda",
                 "repo": "wilds",
-                "stars": 605,
+                "stars": 606,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:40:46.224Z"
@@ -2539,10 +2539,10 @@
                 "language": "Jupyter Notebook",
                 "license": "Apache-2.0",
                 "last_commit": "2026-06-17T13:51:27Z",
-                "open_issues": 360,
+                "open_issues": 359,
                 "owner": "google-deepmind",
                 "repo": "deepmind-research",
-                "stars": 15319,
+                "stars": 15328,
                 "topics": []
               },
               "first_seen": "2026-10-28T21:17:59.926Z"
@@ -2619,7 +2619,7 @@
                 "open_issues": 16,
                 "owner": "py-why",
                 "repo": "pywhyllm",
-                "stars": 323,
+                "stars": 325,
                 "topics": []
               },
               "first_seen": "2026-10-28T21:17:59.926Z"
@@ -2725,7 +2725,7 @@
                     "open_issues": 8,
                     "owner": "xunzheng",
                     "repo": "notears",
-                    "stars": 696,
+                    "stars": 697,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:40:46.224Z"
@@ -2767,7 +2767,7 @@
                     "open_issues": 8,
                     "owner": "xunzheng",
                     "repo": "notears",
-                    "stars": 696,
+                    "stars": 697,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:40:46.224Z"
@@ -2788,7 +2788,7 @@
                     "open_issues": 0,
                     "owner": "larslorch",
                     "repo": "avici",
-                    "stars": 83,
+                    "stars": 84,
                     "topics": [
                       "amortized-inference",
                       "causal-discovery",
@@ -2845,7 +2845,7 @@
                     "open_issues": 96,
                     "owner": "microsoft",
                     "repo": "causica",
-                    "stars": 537,
+                    "stars": 538,
                     "topics": []
                   },
                   "first_seen": "2026-10-28T21:17:59.926Z"
@@ -3058,10 +3058,10 @@
                 "language": "Jupyter Notebook",
                 "license": "GPL-3.0",
                 "last_commit": "2026-01-14T22:41:36Z",
-                "open_issues": 20,
+                "open_issues": 21,
                 "owner": "jakobrunge",
                 "repo": "tigramite",
-                "stars": 1746,
+                "stars": 1751,
                 "topics": []
               },
               "first_seen": "2026-10-28T21:17:59.926Z"
@@ -3076,7 +3076,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T07:14:08.187Z",
+    "last_updated": "2026-12-02T14:05:31.370Z",
     "original_repository_info": {
       "archived": false,
       "description": "An index of algorithms for learning causality with data",
@@ -3088,7 +3088,7 @@
       "open_issues": 2,
       "owner": "rguo12",
       "repo": "awesome-causality-algorithms",
-      "stars": 3306,
+      "stars": 3307,
       "topics": [
         "awesome",
         "baselines",
